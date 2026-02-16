@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://lovneo.com/sitemap.xml
+
+# Specific crawl delays for different bots
+User-agent: Googlebot
+Crawl-delay: 1
+
+User-agent: Bingbot
+Crawl-delay: 1
+
+# Block access to sensitive directories (if any)
+Disallow: /private/
+Disallow: /admin/
+Disallow: /*.pdf$
+
+# Allow important assets
+Allow: /assets/
+Allow: /pages/
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.gif$
+Allow: /*.svg$
+
+# Host directive (helps with canonicalization)
+Host: https://lovneo.com

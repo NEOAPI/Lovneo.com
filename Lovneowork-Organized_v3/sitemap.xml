@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    
+    <!-- Homepage -->
+    <url>
+        <loc>https://lovneo.com/</loc>
+        <lastmod>2025-11-30</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://lovneo.com/assets/images/general/lovneo.jpeg</image:loc>
+            <image:title>LOVnEo - Professional Development Services</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Web Projects Page -->
+    <url>
+        <loc>https://lovneo.com/pages/web-project.html</loc>
+        <lastmod>2025-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://lovneo.com/assets/images/projects/web-projects/Inventory_1.png</image:loc>
+            <image:title>React Inventory POS System Dashboard</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://lovneo.com/assets/images/projects/web-projects/student_portal1.png</image:loc>
+            <image:title>Student Portal Management System</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Mobile Apps Page -->
+    <url>
+        <loc>https://lovneo.com/pages/mobile-app.html</loc>
+        <lastmod>2025-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://lovneo.com/assets/images/projects/spentsor/Spentsor_lovneo.png</image:loc>
+            <image:title>Spentsor Expense Tracking App</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://lovneo.com/assets/images/projects/gymaxis/Banner_fitflow.jpg</image:loc>
+            <image:title>Gym Axis Fitness Management App</image:title>
+        </image:image>
+    </url>
+    
+    <!-- AI Solutions Page -->
+    <url>
+        <loc>https://lovneo.com/pages/aisolutions.html</loc>
+        <lastmod>2025-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://lovneo.com/assets/images/projects/ai-solutions/RAG.jpg</image:loc>
+            <image:title>AI RAG System Solution</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://lovneo.com/assets/images/projects/ai-solutions/vehicle_counting_system.png</image:loc>
+            <image:title>AI Vehicle Counting System</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Spentsor Page -->
+    <url>
+        <loc>https://lovneo.com/pages/spentsor.html</loc>
+        <lastmod>2025-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+</urlset>
